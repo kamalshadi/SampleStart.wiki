@@ -1,3 +1,3 @@
 #This page contains all database info
 ### REdis
-Redis is great
+Redis is [hi](https://github.com/kamalshadi/SampleStart/wiki)
